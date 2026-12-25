@@ -9,7 +9,16 @@ FRASE = re.compile(r"(?<=[.!?])\s+")
 MARCADOR = re.compile(r"^\s*(?:\d+[.)]\s+|[-*•]\s+)")
 
 
+GARANTIA = re.compile(
+    r"leg[ií]tim|\b(?:é|está|parece)(?: ser)? segur|pode (?:confiar|ficar tranquil)"
+    r"|não (?:é|parece)(?: ser)?(?: um)? golpe",
+    re.IGNORECASE,
+)
 TAMANHO_TELEFONE = 7
+
+
+def promete_seguranca(texto):
+    return GARANTIA.search(texto) is not None
 
 
 def _numeros(texto):

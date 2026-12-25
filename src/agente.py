@@ -14,13 +14,24 @@ from config import (
     TEMPO_LIMITE_MS,
 )
 from privacidade import ocultar_dados
-from validacao import limpar_lista, limpar_texto, passo_confiavel
+from validacao import (
+    limpar_lista,
+    limpar_texto,
+    passo_confiavel,
+    promete_seguranca,
+)
 
 NIVEIS_SEM_BASE = ("falta_informacao", "fora_do_tema")
 SEM_RESPOSTA_SEGURA = (
     "Não encontrei essa informação na minha base, então prefiro não arriscar. "
     "Enquanto isso, não pague, não passe dados e confirme a situação pelo canal "
     "oficial da empresa ou do banco."
+)
+
+SEM_GARANTIA = (
+    "Não encontrei sinais de golpe no que você contou, mas isso não garante que "
+    "está tudo certo. Na dúvida, confirme pelo canal oficial antes de pagar ou "
+    "passar dados."
 )
 
 
@@ -136,6 +147,8 @@ class Agente:
             return Resposta(
                 "falta_informacao", SEM_RESPOSTA_SEGURA, cortes=cortes, modelo=modelo
             )
+        if analise.nivel == "sem_sinais" and promete_seguranca(texto):
+            texto = SEM_GARANTIA
         return Resposta(
             nivel=analise.nivel,
             texto=texto,

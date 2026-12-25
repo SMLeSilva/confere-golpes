@@ -76,7 +76,8 @@ def conversar(agente, pergunta):
         except AssistenteIndisponivel:
             st.session_state.mensagens.pop()
             st.warning(
-                "Não consegui responder agora. O limite gratuito pode ter acabado. "
+                "Não consegui responder agora. O Gemini está lento ou o limite "
+                "gratuito acabou. "
                 "Tente de novo em alguns minutos. Até lá, não pague nem passe dados. "
                 "Se já caiu no golpe, fale com o seu banco agora."
             )
