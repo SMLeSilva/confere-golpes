@@ -179,6 +179,22 @@
     "fontes": ["glossario_mj", "cert_evite"]
   },
   {
+    "id": "comprovante_falso",
+    "nome": "Comprovante falso ou Pix agendado",
+    "como_funciona": "O golpista compra algo e manda um comprovante falso ou de um Pix agendado, que pode ser cancelado antes de cair. Quem vendeu entrega o produto e fica sem o dinheiro.",
+    "sinais": [
+      "Comprovante com a palavra agendado ou com data futura",
+      "Pressa para receber o produto",
+      "O valor não aparece no extrato"
+    ],
+    "o_que_fazer": [
+      "Só entregar o produto depois de ver o dinheiro no extrato do seu banco",
+      "Não confiar apenas na imagem do comprovante",
+      "Guardar as conversas e o comprovante recebido"
+    ],
+    "fontes": ["serasa_pix_agendado"]
+  },
+  {
     "id": "pix_por_engano",
     "nome": "Pix por engano",
     "como_funciona": "O golpista envia um Pix e pede a devolução para outra conta. Depois aciona o MED, e a vítima perde o valor duas vezes.",

@@ -64,5 +64,11 @@
     "titulo": "Apoio emocional gratuito, 24 horas",
     "orgao": "CVV",
     "url": "https://www.cvv.org.br"
+  },
+  {
+    "id": "serasa_pix_agendado",
+    "titulo": "Golpes e fraudes com Pix",
+    "orgao": "Serasa",
+    "url": "https://www.serasa.com.br/premium/blog/golpes-e-fraudes-com-pix/"
   }
 ]
