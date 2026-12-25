@@ -1,0 +1,342 @@
+[
+  {
+    "id": "falsa_central",
+    "nome": "Falsa central de atendimento",
+    "como_funciona": "Alguém liga ou manda mensagem fingindo ser do banco, fala de invasão ou compra suspeita e leva a pessoa a transferir dinheiro, passar dados ou instalar aplicativos.",
+    "sinais": [
+      "Contato inesperado dizendo ser do banco",
+      "Pressa ou tom de autoridade",
+      "Pedido de senha, código, Pix ou transferência",
+      "O número do banco aparece na tela, mas ele pode ser imitado",
+      "Pedido para não contar a ninguém"
+    ],
+    "o_que_fazer": [
+      "Desligar sem passar nenhum dado",
+      "Ligar você mesmo para o número que está no verso do cartão, de preferência de outro telefone",
+      "Não fazer Pix nem transferência para cancelar uma compra"
+    ],
+    "fontes": ["glossario_mj", "enccla_falsa_central", "golpes_recorrentes"]
+  },
+  {
+    "id": "conta_segura",
+    "nome": "Conta segura ou agência investigada",
+    "como_funciona": "Um falso policial ou funcionário diz que a agência está sob investigação e manda transferir o saldo para uma conta segura.",
+    "sinais": [
+      "Pedido para mover o dinheiro para uma conta segura ou monitorada",
+      "Pessoa que se diz policial ou investigador",
+      "Pedido de segredo"
+    ],
+    "o_que_fazer": [
+      "Não transferir o dinheiro",
+      "Encerrar o contato",
+      "Falar com o banco pelo número do cartão ou pelo aplicativo"
+    ],
+    "fontes": ["glossario_mj", "enccla_falsa_central"]
+  },
+  {
+    "id": "falso_motoboy",
+    "nome": "Falso motoboy",
+    "como_funciona": "Um falso funcionário diz que o cartão foi clonado, pede a senha e manda alguém buscar o cartão. Mesmo cortado, o chip continua funcionando.",
+    "sinais": [
+      "Pedido para cortar o cartão e entregar a alguém",
+      "Pedido de senha por telefone",
+      "Motoboy enviado para buscar o cartão"
+    ],
+    "o_que_fazer": [
+      "Não entregar o cartão: bancos não buscam cartões na casa do cliente",
+      "Desligar e ligar para o banco por outro aparelho",
+      "Bloquear o cartão pelo aplicativo se já tiver entregado"
+    ],
+    "fontes": ["glossario_mj", "golpes_recorrentes"]
+  },
+  {
+    "id": "mao_fantasma",
+    "nome": "Mão fantasma (acesso remoto)",
+    "como_funciona": "A pessoa é convencida a instalar um aplicativo de acesso remoto, e o golpista passa a controlar o celular ou o computador.",
+    "sinais": [
+      "Pedido para instalar aplicativo de suporte, segurança ou acesso remoto",
+      "Pedido para compartilhar a tela",
+      "Link de instalação fora da loja oficial"
+    ],
+    "o_que_fazer": [
+      "Não instalar nada a pedido de quem entrou em contato",
+      "Se já instalou, desligar a internet do aparelho e avisar o banco por outro aparelho",
+      "Restaurar o celular de fábrica se o aplicativo foi indicado pelo golpista"
+    ],
+    "fontes": ["glossario_mj", "enccla_falsa_central", "cert_o_que_fazer"]
+  },
+  {
+    "id": "familiar_numero_novo",
+    "nome": "Familiar ou amigo com número novo",
+    "como_funciona": "O golpista usa a foto de um conhecido em outro número e pede dinheiro. A voz ou o rosto também podem ser imitados com inteligência artificial.",
+    "sinais": [
+      "Mensagem de número desconhecido dizendo que trocou de celular",
+      "Pedido de Pix com urgência",
+      "Conta de destino em nome de outra pessoa"
+    ],
+    "o_que_fazer": [
+      "Confirmar pelo número antigo ou por uma ligação antes de salvar o contato ou transferir",
+      "Não fazer o Pix antes da confirmação",
+      "Denunciar e bloquear o número"
+    ],
+    "fontes": ["glossario_mj", "cert_evite", "cert_sinais"]
+  },
+  {
+    "id": "whatsapp_furtado",
+    "nome": "Roubo da conta do WhatsApp",
+    "como_funciona": "O golpista finge ser de uma loja ou empresa, pede o código recebido por SMS e assume a conta para pedir dinheiro aos contatos.",
+    "sinais": [
+      "Pedido de código recebido por SMS",
+      "Falsa pesquisa, cadastro ou confirmação de anúncio",
+      "WhatsApp desconectado de repente"
+    ],
+    "o_que_fazer": [
+      "Nunca repassar códigos recebidos",
+      "Ativar a verificação em duas etapas",
+      "Avisar os contatos por outro meio se perder a conta"
+    ],
+    "fontes": ["glossario_mj", "golpes_recorrentes", "cert_o_que_fazer"]
+  },
+  {
+    "id": "link_falso",
+    "nome": "Link falso (phishing)",
+    "como_funciona": "Mensagens ou páginas falsas usam pretextos como conta irregular, pontos a vencer ou CPF cancelado para capturar dados.",
+    "sinais": [
+      "Link recebido por SMS, e-mail ou WhatsApp",
+      "Endereço parecido com o oficial, mas diferente",
+      "Ameaça de bloqueio ou prazo curto",
+      "Pedido de atualização de token, dados ou aplicativo"
+    ],
+    "o_que_fazer": [
+      "Não clicar no link",
+      "Digitar o endereço oficial no navegador ou abrir o aplicativo oficial",
+      "Trocar a senha se já tiver digitado os dados"
+    ],
+    "fontes": ["golpes_recorrentes", "cert_evite", "cert_sinais"]
+  },
+  {
+    "id": "falsa_taxa_encomenda",
+    "nome": "Falsa taxa de encomenda",
+    "como_funciona": "Uma mensagem cobra uma taxa para liberar uma encomenda e leva a um site que imita o oficial.",
+    "sinais": [
+      "Cobrança de taxa por mensagem",
+      "Link para pagamento fora do site da loja ou da transportadora",
+      "Encomenda que a pessoa não reconhece"
+    ],
+    "o_que_fazer": [
+      "Não pagar pelo link",
+      "Consultar a encomenda digitando o site oficial no navegador",
+      "Pagar apenas pela plataforma onde a compra foi feita"
+    ],
+    "fontes": ["glossario_mj", "cert_evite", "cert_sinais"]
+  },
+  {
+    "id": "boleto_falso",
+    "nome": "Boleto falso ou adulterado",
+    "como_funciona": "Um boleto em nome de uma empresa conhecida desvia o pagamento para outra conta.",
+    "sinais": [
+      "Nome ou CNPJ do recebedor diferente da empresa",
+      "Valor diferente do esperado",
+      "Boleto recebido por mensagem sem ter sido pedido"
+    ],
+    "o_que_fazer": [
+      "Conferir se a despesa é devida, o valor, o nome e o CNPJ do recebedor antes de pagar",
+      "Confirmar com a empresa por um canal oficial",
+      "Se já pagou, procurar o banco imediatamente"
+    ],
+    "fontes": ["glossario_mj", "cert_evite", "cert_o_que_fazer"]
+  },
+  {
+    "id": "qr_code_falso",
+    "nome": "QR Code falso",
+    "como_funciona": "Um QR Code adulterado ou recebido por mensagem leva a um pagamento para o golpista.",
+    "sinais": [
+      "Adesivo colado por cima do código original",
+      "QR Code recebido por mensagem",
+      "Recebedor desconhecido na tela de pagamento"
+    ],
+    "o_que_fazer": [
+      "Conferir o valor e o nome do recebedor antes de confirmar",
+      "Ignorar QR Codes recebidos por mensagem",
+      "Usar apenas códigos de fontes oficiais"
+    ],
+    "fontes": ["cert_evite"]
+  },
+  {
+    "id": "falsa_venda",
+    "nome": "Falsa venda ou loja falsa",
+    "como_funciona": "Um anúncio ou site falso oferece produto ou serviço com preço muito vantajoso e some depois do pagamento.",
+    "sinais": [
+      "Preço muito abaixo do normal",
+      "Pedido de pagamento fora da plataforma",
+      "Perfil ou site recente, com pouca informação"
+    ],
+    "o_que_fazer": [
+      "Pesquisar a reputação do vendedor antes de comprar",
+      "Pagar somente dentro da plataforma",
+      "Guardar anúncio, conversa e comprovante"
+    ],
+    "fontes": ["glossario_mj", "cert_evite"]
+  },
+  {
+    "id": "pix_por_engano",
+    "nome": "Pix por engano",
+    "como_funciona": "O golpista envia um Pix e pede a devolução para outra conta. Depois aciona o MED, e a vítima perde o valor duas vezes.",
+    "sinais": [
+      "Desconhecido dizendo que fez um Pix errado",
+      "Pedido para devolver em uma conta diferente da que enviou",
+      "Pressa para devolver"
+    ],
+    "o_que_fazer": [
+      "Conferir no extrato se o Pix realmente caiu",
+      "Devolver apenas pela opção de devolução do próprio Pix no aplicativo, que manda o valor para a conta de origem",
+      "Não fazer um novo Pix"
+    ],
+    "fontes": ["glossario_mj", "cert_evite"]
+  },
+  {
+    "id": "falso_investimento",
+    "nome": "Falso investimento",
+    "como_funciona": "Perfis ou sites prometem ganho rápido, mostram provas forjadas e cobram taxas quando a pessoa tenta resgatar o dinheiro.",
+    "sinais": [
+      "Promessa de lucro rápido ou garantido",
+      "Prints de ganhos de outras pessoas",
+      "Cobrança de taxa para liberar o saque",
+      "Indicação por famoso, que pode ser imitação com inteligência artificial"
+    ],
+    "o_que_fazer": [
+      "Não enviar dinheiro nem pagar taxa para sacar",
+      "Conferir se a empresa está autorizada pela CVM",
+      "Usar a ferramenta gratuita ContraGolpe, da CVM"
+    ],
+    "fontes": ["glossario_mj", "cert_sinais", "cvm_contragolpe"]
+  },
+  {
+    "id": "falso_emprestimo",
+    "nome": "Falso empréstimo",
+    "como_funciona": "Uma falsa oferta de empréstimo, portabilidade ou renegociação exige taxa antecipada ou transferência para terceiros.",
+    "sinais": [
+      "Pagamento antes de receber o empréstimo",
+      "Depósito em conta de pessoa física",
+      "Pressa para fechar"
+    ],
+    "o_que_fazer": [
+      "Não pagar nada adiantado",
+      "Perguntar por que a taxa não é descontada do valor a receber",
+      "Confirmar com a instituição por um canal oficial"
+    ],
+    "fontes": ["glossario_mj", "cert_sinais"]
+  },
+  {
+    "id": "falso_emprego",
+    "nome": "Falso emprego",
+    "como_funciona": "Uma vaga com salário alto por tarefas simples é seguida de cobrança de taxa ou pedido de dados.",
+    "sinais": [
+      "Ganho alto para tarefas simples, como curtir vídeos",
+      "Pedido de pagamento para começar ou para liberar ganhos",
+      "Contato inesperado por mensagem"
+    ],
+    "o_que_fazer": [
+      "Não pagar para trabalhar",
+      "Não enviar documentos antes de confirmar a vaga",
+      "Procurar a vaga no site oficial da empresa"
+    ],
+    "fontes": ["glossario_mj", "cert_sinais"]
+  },
+  {
+    "id": "falso_leilao",
+    "nome": "Falso leilão",
+    "como_funciona": "Um site de leilão falso cobra depósito ou pagamento por um bem que nunca será entregue.",
+    "sinais": [
+      "Preço muito baixo por carro ou imóvel",
+      "Pedido de depósito para dar lances",
+      "Link recebido por mensagem ou anúncio"
+    ],
+    "o_que_fazer": [
+      "Pesquisar a reputação do site antes de se cadastrar",
+      "Não enviar dados nem depósito sem confirmar a origem",
+      "Conferir o endereço do site com atenção"
+    ],
+    "fontes": ["glossario_mj", "golpes_recorrentes"]
+  },
+  {
+    "id": "falso_advogado",
+    "nome": "Falso advogado",
+    "como_funciona": "Alguém se passa por advogado ou representante da Justiça e cobra taxa para liberar processo, precatório ou herança.",
+    "sinais": [
+      "Cobrança de taxa para receber um valor",
+      "Contato por número diferente do advogado conhecido",
+      "Dados reais do processo usados para convencer"
+    ],
+    "o_que_fazer": [
+      "Não pagar a taxa",
+      "Falar com o advogado pelo telefone que você já tinha",
+      "Guardar as mensagens"
+    ],
+    "fontes": ["glossario_mj", "cert_sinais"]
+  },
+  {
+    "id": "golpe_do_amor",
+    "nome": "Golpe do amor",
+    "como_funciona": "O golpista cria um vínculo afetivo falso e convence a pessoa a enviar dinheiro.",
+    "sinais": [
+      "Relacionamento só pela internet que evolui rápido",
+      "Desculpas para não aparecer",
+      "Pedido de dinheiro por emergência, viagem ou presente retido"
+    ],
+    "o_que_fazer": [
+      "Não enviar dinheiro",
+      "Conversar com alguém de confiança sobre a situação",
+      "Guardar as conversas e bloquear o perfil"
+    ],
+    "fontes": ["glossario_mj", "cert_sinais"]
+  },
+  {
+    "id": "falso_beneficio",
+    "nome": "Falso benefício ou prêmio",
+    "como_funciona": "Alguém diz que a pessoa ganhou um prêmio ou tem direito a um benefício e pede dados ou uma taxa para liberar.",
+    "sinais": [
+      "Prêmio de sorteio que a pessoa não fez",
+      "Taxa para receber dinheiro",
+      "Pedido de dados pessoais ou foto do rosto"
+    ],
+    "o_que_fazer": [
+      "Não pagar taxa nem enviar dados",
+      "Consultar o benefício no canal oficial do órgão",
+      "Encerrar o contato"
+    ],
+    "fontes": ["glossario_mj", "cert_sinais"]
+  },
+  {
+    "id": "maquininha",
+    "nome": "Golpe da maquininha",
+    "como_funciona": "O golpista usa uma maquininha com visor quebrado ou coberto e cobra um valor maior, ou troca o cartão na hora do pagamento.",
+    "sinais": [
+      "Visor danificado ou coberto",
+      "Pedido para passar o cartão de novo sem explicação",
+      "Alguém que pega o cartão da sua mão"
+    ],
+    "o_que_fazer": [
+      "Conferir o valor no visor antes de pagar e recusar se não der para ver",
+      "Pagar pelo aplicativo sempre que possível",
+      "Contestar a compra e bloquear o cartão se o valor estiver errado"
+    ],
+    "fontes": ["glossario_mj", "golpes_recorrentes", "cert_o_que_fazer"]
+  },
+  {
+    "id": "falso_sequestro",
+    "nome": "Falso sequestro ou extorsão",
+    "como_funciona": "O criminoso diz que um parente foi sequestrado, ou ameaça a pessoa ou a divulgação de fotos íntimas, para receber dinheiro.",
+    "sinais": [
+      "Ameaça e pressão para não desligar",
+      "Exigência de Pix imediato",
+      "Impedimento de falar com o parente"
+    ],
+    "o_que_fazer": [
+      "Tentar falar com o parente por outro telefone",
+      "Ligar para a polícia no 190 se houver perigo",
+      "Guardar as provas e registrar boletim de ocorrência"
+    ],
+    "fontes": ["glossario_mj", "cert_o_que_fazer"]
+  }
+]

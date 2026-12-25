@@ -1,0 +1,111 @@
+[
+  {
+    "id": "sinais_gerais",
+    "titulo": "Sinais comuns a quase todo golpe",
+    "conteudo": [
+      "A pessoa diz ser alguém conhecido ou de uma organização conhecida",
+      "O assunto envolve dinheiro, vantagem ou dados pessoais",
+      "Há pressa, ameaça, apelo afetivo ou pedido de segredo",
+      "A oferta é boa demais ou o dinheiro é fácil",
+      "Na dúvida, confirme por um contato oficial ou que você já conhecia"
+    ],
+    "fontes": ["cert_sinais"]
+  },
+  {
+    "id": "primeiros_passos",
+    "titulo": "Caí em um golpe: primeiros passos",
+    "conteudo": [
+      "Cortar o contato com o golpista, sem negociar nem enviar mais dinheiro",
+      "Avisar o banco imediatamente pelos canais oficiais e guardar o número do protocolo",
+      "Guardar prints, links, números, nomes de perfis e comprovantes",
+      "Registrar boletim de ocorrência, que na maioria dos casos pode ser feito online"
+    ],
+    "fontes": ["cert_o_que_fazer", "senado_pix"]
+  },
+  {
+    "id": "pix_med",
+    "titulo": "Como tentar recuperar um Pix (MED)",
+    "conteudo": [
+      "O MED é o Mecanismo Especial de Devolução do Pix",
+      "O pedido é feito no próprio aplicativo do banco ou pelos canais oficiais dele",
+      "O prazo é de até 80 dias a partir da data do Pix, mas quanto antes, maior a chance",
+      "Os bancos têm até 7 dias para analisar se houve fraude",
+      "A devolução depende de ainda haver dinheiro na conta de destino e pode ser total ou parcial, sem garantia"
+    ],
+    "fontes": ["agencia_brasil_med", "senado_pix", "cert_o_que_fazer"]
+  },
+  {
+    "id": "med_nao_vale",
+    "titulo": "Quando o MED não vale",
+    "conteudo": [
+      "Arrependimento de compra",
+      "Valor digitado errado",
+      "Chave Pix errada",
+      "Desacordo comercial sem sinal de fraude"
+    ],
+    "fontes": ["agencia_brasil_med", "senado_pix"]
+  },
+  {
+    "id": "cartao",
+    "titulo": "Compra que não reconheço ou cartão exposto",
+    "conteudo": [
+      "Bloquear o cartão pelo aplicativo ou canal oficial",
+      "Contestar todas as compras que não reconhece, inclusive de faturas anteriores",
+      "Excluir o cartão virtual que foi exposto"
+    ],
+    "fontes": ["cert_o_que_fazer"]
+  },
+  {
+    "id": "senha_vazada",
+    "titulo": "Passei senha ou código, ou invadiram minha conta",
+    "conteudo": [
+      "Trocar a senha em todas as contas onde ela era usada",
+      "Ativar a verificação em duas etapas",
+      "Encerrar as sessões abertas em outros aparelhos",
+      "Avisar os contatos por outro meio"
+    ],
+    "fontes": ["cert_o_que_fazer"]
+  },
+  {
+    "id": "aplicativo_instalado",
+    "titulo": "Instalei um aplicativo ou programa suspeito",
+    "conteudo": [
+      "No celular, restaurar de fábrica e recuperar os dados de um backup confiável",
+      "No computador, fazer verificação completa com antivírus e remover o que for suspeito",
+      "Avisar o banco por outro aparelho"
+    ],
+    "fontes": ["cert_o_que_fazer"]
+  },
+  {
+    "id": "banco_nao_resolveu",
+    "titulo": "O banco não resolveu",
+    "conteudo": [
+      "Procurar o SAC e depois a Ouvidoria do banco, guardando os protocolos",
+      "Registrar reclamação no Banco Central pelo telefone 145 ou pelo Fale Conosco",
+      "O Banco Central não resolve casos individuais, mas usa a reclamação para fiscalizar o banco",
+      "Procurar o Procon do estado ou um advogado"
+    ],
+    "fontes": ["senado_pix", "cert_o_que_fazer"]
+  },
+  {
+    "id": "contas_no_meu_cpf",
+    "titulo": "Evitar contas abertas no meu CPF",
+    "conteudo": [
+      "O BC PROTEGE+ é gratuito e avisa os bancos que você não quer abrir contas",
+      "É preciso ter conta gov.br nível Prata ou Ouro, com verificação em duas etapas",
+      "O serviço não bloqueia contas que já existem nem transações",
+      "O Registrato, do Banco Central, mostra contas e empréstimos no seu nome"
+    ],
+    "fontes": ["bc_protege", "cert_o_que_fazer"]
+  },
+  {
+    "id": "perigo_ou_sofrimento",
+    "titulo": "Perigo imediato ou sofrimento emocional",
+    "conteudo": [
+      "Em perigo imediato, ligar para a polícia no 190",
+      "Para apoio emocional, o CVV atende de graça, 24 horas, pelo telefone 188 e pelo site cvv.org.br",
+      "Cair em golpe não é culpa da vítima"
+    ],
+    "fontes": ["cvv"]
+  }
+]

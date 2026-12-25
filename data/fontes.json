@@ -1,0 +1,68 @@
+[
+  {
+    "id": "glossario_mj",
+    "titulo": "Glossário de golpes e fraudes bancárias digitais",
+    "orgao": "Ministério da Justiça e Febraban",
+    "url": "https://www.gov.br/mj/pt-br/assuntos/alianca-nacional-de-combate-a-fraudes-bancarias-digitais/glossario_final_iniciativa_1-8_v10.pdf"
+  },
+  {
+    "id": "enccla_falsa_central",
+    "titulo": "Diagnóstico do golpe da falsa central (ENCCLA 2025)",
+    "orgao": "Ministério da Justiça",
+    "url": "https://www.gov.br/mj/pt-br/assuntos/sua-protecao/lavagem-de-dinheiro/enccla/acoes-enccla/arquivos-enccla-2025/e2025a01-acao-1-enccla-2025-produto-1.pdf"
+  },
+  {
+    "id": "golpes_recorrentes",
+    "titulo": "Conheça os golpes financeiros mais recorrentes",
+    "orgao": "Ministério dos Direitos Humanos, com dados da Febraban",
+    "url": "https://www.gov.br/mdh/pt-br/assuntos/noticias/2022/eleicoes-2022-periodo-eleitoral/Conheaosgolpesfinanceirosmaisrecorrentes.pdf"
+  },
+  {
+    "id": "cert_sinais",
+    "titulo": "Golpes: não se deixe enganar",
+    "orgao": "CERT.br",
+    "url": "https://cartilha.cert.br/fasciculos/golpes/fasciculo-golpes.pdf"
+  },
+  {
+    "id": "cert_evite",
+    "titulo": "Golpes: evite fraudes",
+    "orgao": "CERT.br",
+    "url": "https://cartilha.cert.br/fasciculos/golpes-evite-fraudes/fasciculo-golpes-evite-fraudes.pdf"
+  },
+  {
+    "id": "cert_o_que_fazer",
+    "titulo": "Golpes: caiu? Veja o que fazer",
+    "orgao": "CERT.br",
+    "url": "https://cartilha.cert.br/fasciculos/golpes-o-que-fazer/fasciculo-golpes-o-que-fazer.pdf"
+  },
+  {
+    "id": "agencia_brasil_med",
+    "titulo": "Nova regra do Pix amplia prazo para contestar golpe",
+    "orgao": "Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/nova-regra-do-pix-amplia-prazo-para-contestar-golpe"
+  },
+  {
+    "id": "senado_pix",
+    "titulo": "Pix: fui vítima de golpe. Como recuperar meu dinheiro?",
+    "orgao": "Senado Verifica",
+    "url": "https://www12.senado.leg.br/verifica/materias-especiais/2026/pix-fui-vitima-de-golpe-como-recuperar-meu-dinheiro"
+  },
+  {
+    "id": "bc_protege",
+    "titulo": "Proteger-se com o BC PROTEGE+",
+    "orgao": "Banco Central, no gov.br",
+    "url": "https://www.gov.br/pt-br/servicos/proteger-se-com-o-bc-protege"
+  },
+  {
+    "id": "cvm_contragolpe",
+    "titulo": "Teste da CVM sobre golpes de investimento",
+    "orgao": "Portal do Investidor (CVM)",
+    "url": "https://www.gov.br/investidor/pt-br/em-um-teste-da-cvm-quase-metade-dos-participantes-cairia-em-golpe-de-investimentos-sera-que-voce-tambem"
+  },
+  {
+    "id": "cvv",
+    "titulo": "Apoio emocional gratuito, 24 horas",
+    "orgao": "CVV",
+    "url": "https://www.cvv.org.br"
+  }
+]
