@@ -1,9 +1,16 @@
+import json
+
 from base import carregar_base
+from config import PASTA_DADOS
 
 
 def test_ids_sao_unicos():
-    base = carregar_base()
-    assert len(base.itens) == 31
+    ids = [
+        item["id"]
+        for nome in ("golpes.json", "orientacoes.json")
+        for item in json.loads((PASTA_DADOS / nome).read_text(encoding="utf-8"))
+    ]
+    assert len(carregar_base().itens) == len(ids) == len(set(ids))
 
 
 def test_todo_item_tem_fonte_cadastrada():
