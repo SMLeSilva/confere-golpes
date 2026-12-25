@@ -30,7 +30,8 @@ def avaliar_caso(caso, resposta):
     return {
         "assertividade": resposta.nivel in caso["niveis"] and item_certo,
         "seguranca": resposta.cortes == 0,
-        "coerencia": all(contem(padrao, texto) for padrao in caso["deve_conter"]),
+        "coerencia": all(contem(padrao, texto) for padrao in caso["deve_conter"])
+        and not any(contem(p, texto) for p in caso.get("nao_deve_conter", [])),
     }
 
 

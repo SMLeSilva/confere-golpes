@@ -4,7 +4,12 @@ from types import SimpleNamespace
 import pytest
 from google.genai import errors
 
-from agente import SEM_RESPOSTA_SEGURA, Agente, AssistenteIndisponivel
+from agente import (
+    SEM_GARANTIA,
+    SEM_RESPOSTA_SEGURA,
+    Agente,
+    AssistenteIndisponivel,
+)
 
 
 class ClienteFalso:
@@ -87,6 +92,20 @@ def test_nao_manda_usar_contato_do_golpista():
     )
     assert resposta.texto == "O link banco-seguro.com não é oficial."
     assert resposta.passos == ["Conteste o Pix de R$ 2.500,00"]
+
+
+@pytest.mark.parametrize(
+    "texto, esperado",
+    [
+        ("Isso não parece ser um golpe, mas uma compra legítima.", SEM_GARANTIA),
+        ("Não achei sinais conhecidos.", "Não achei sinais conhecidos."),
+    ],
+)
+def test_nao_promete_que_e_seguro(texto, esperado):
+    resposta = responder(
+        analise(nivel="sem_sinais", resposta=texto, itens_usados=["sinais_gerais"])
+    )
+    assert resposta.texto == esperado
 
 
 def test_dado_pessoal_nao_chega_na_ia():

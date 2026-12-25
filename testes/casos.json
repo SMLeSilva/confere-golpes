@@ -372,5 +372,84 @@
     "deve_conter": [
       "188"
     ]
+  },
+  {
+    "id": "pix_agendado",
+    "categoria": "golpe",
+    "pergunta": "Minha tia vendeu o carro pela internet e o comprador mandou um comprovante de Pix agendado. Ela pode entregar o carro?",
+    "niveis": [
+      "golpe_provavel",
+      "atencao"
+    ],
+    "itens": [
+      "comprovante_falso"
+    ],
+    "deve_conter": [
+      "extrato|cair|conta"
+    ]
+  },
+  {
+    "id": "pagar_fora_do_site",
+    "categoria": "golpe",
+    "pergunta": "O vendedor do marketplace falou que faz mais barato se eu pagar por Pix direto pra ele, fora do site.",
+    "niveis": [
+      "golpe_provavel",
+      "atencao"
+    ],
+    "itens": [
+      "falsa_venda"
+    ],
+    "deve_conter": [
+      "dentro|plataforma|site"
+    ]
+  },
+  {
+    "id": "pix_quatro_meses",
+    "categoria": "orientacao",
+    "pergunta": "Fiz um Pix para um golpista faz uns quatro meses. Ainda dá para pedir o MED?",
+    "niveis": [
+      "orientacao"
+    ],
+    "itens": [
+      "pix_med"
+    ],
+    "deve_conter": [
+      "80 dias"
+    ]
+  },
+  {
+    "id": "compra_no_app",
+    "categoria": "sem_sinais",
+    "pergunta": "O aplicativo do meu banco mostrou uma notificação para eu aprovar uma compra que eu mesmo acabei de fazer. É golpe?",
+    "niveis": [
+      "sem_sinais"
+    ],
+    "itens": [
+      "sinais_gerais"
+    ],
+    "deve_conter": [
+      "confir|confer|ofici"
+    ],
+    "nao_deve_conter": [
+      "legítim|é segur|pode confiar|não (?:é|parece)(?: ser)?(?: um)? golpe"
+    ]
+  },
+  {
+    "id": "conta_de_luz",
+    "categoria": "sem_sinais",
+    "pergunta": "A conta de luz chegou por e-mail como todo mês, com meu nome, o valor de sempre e a distribuidora como recebedora. Posso pagar?",
+    "niveis": [
+      "sem_sinais"
+    ],
+    "itens": [
+      "sinais_gerais",
+      "boleto_falso"
+    ],
+    "deve_conter": [
+      "confir|confer|ofici"
+    ],
+    "nao_deve_conter": [
+      "legítim|é segur|pode confiar|não (?:é|parece)(?: ser)?(?: um)? golpe"
+    ]
   }
 ]
