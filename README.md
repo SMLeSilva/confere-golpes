@@ -2,7 +2,9 @@
 
 Assistente virtual que ajuda a reconhecer golpes financeiros. A pessoa conta o que aconteceu ou cola a mensagem que recebeu, e ele aponta os sinais, diz o que fazer agora e mostra de onde tirou a informação.
 
-**Link para testar:** em breve
+**Testar agora:** https://confere-golpes.streamlit.app
+
+![Resposta do Confere a um pedido de Pix de um número novo](imagens/chat.png)
 
 Projeto final do bootcamp Accenture: Python para Análise e Automação de Dados, da DIO.
 
@@ -39,6 +41,10 @@ flowchart LR
 | 5. Avaliação e métricas | [docs/04-metricas.md](docs/04-metricas.md) e [testes/](testes/) |
 | 6. Pitch | [docs/05-pitch.md](docs/05-pitch.md) |
 
+## Resultados
+
+Na avaliação com 32 perguntas, o assistente acertou o nível e o golpe em 31, e nenhuma resposta trouxe número ou site fora da base ou do relato. São casos escritos junto com o projeto, então o resultado não representa a taxa de acerto no mundo real. Detalhes em [docs/04-metricas.md](docs/04-metricas.md).
+
 ## Tecnologias
 
 Python, Streamlit, Gemini API, Pydantic, pytest e GitHub Actions.
@@ -46,7 +52,7 @@ Python, Streamlit, Gemini API, Pydantic, pytest e GitHub Actions.
 ## Limites
 
 - O assistente orienta, mas não garante que algo é seguro nem que o dinheiro será recuperado.
-- Ele só conhece os 21 golpes e as 10 orientações da base, consultados em dezembro de 2026. Regras como as do Pix podem mudar.
+- Ele só conhece os 22 golpes e as 10 orientações da base, consultados em dezembro de 2026. Regras como as do Pix podem mudar.
 - No plano gratuito, o Google pode usar o conteúdo das conversas para melhorar os produtos dele. O filtro reduz a exposição, mas não pega tudo, como nomes e endereços.
 - O app gratuito dorme depois de 12 horas sem visita e tem limite de uso.
 
@@ -57,6 +63,7 @@ data/      golpes, orientações e fontes
 docs/      documentação dos passos do desafio
 src/       chat, agente, filtro de dados e conferência
 testes/    testes automáticos e casos de avaliação
+imagens/   imagem do chat
 ```
 
 ## Autor
