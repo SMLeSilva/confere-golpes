@@ -14,12 +14,7 @@ from config import (
     TEMPO_LIMITE_MS,
 )
 from privacidade import ocultar_dados
-from validacao import (
-    limpar_lista,
-    limpar_texto,
-    passo_confiavel,
-    promete_seguranca,
-)
+from validacao import limpar_lista, limpar_texto, passo_confiavel
 
 NIVEIS_SEM_BASE = ("falta_informacao", "fora_do_tema")
 SEM_RESPOSTA_SEGURA = (
@@ -147,7 +142,7 @@ class Agente:
             return Resposta(
                 "falta_informacao", SEM_RESPOSTA_SEGURA, cortes=cortes, modelo=modelo
             )
-        if analise.nivel == "sem_sinais" and promete_seguranca(texto):
+        if analise.nivel == "sem_sinais":
             texto = SEM_GARANTIA
         return Resposta(
             nivel=analise.nivel,
