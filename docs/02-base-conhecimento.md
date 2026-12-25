@@ -6,13 +6,13 @@ O desafio traz dados fictícios de um cliente de banco. Como o tema aqui é outr
 
 | Arquivo | Conteúdo |
 |---|---|
-| `data/golpes.json` | 21 golpes: como funciona, sinais e o que fazer |
+| `data/golpes.json` | 22 golpes: como funciona, sinais e o que fazer |
 | `data/orientacoes.json` | 10 orientações: Pix, cartão, senha vazada, reclamações e outras |
-| `data/fontes.json` | 11 fontes, com órgão e link |
+| `data/fontes.json` | 12 fontes, com órgão e link |
 
 ## Fontes
 
-As informações vêm de Ministério da Justiça, Banco Central, CVM, CERT.br, Senado Verifica, Agência Brasil, Febraban e CVV. Foram consultadas em dezembro de 2026.
+As informações vêm de Ministério da Justiça, Banco Central, CVM, CERT.br, Senado Verifica, Agência Brasil, Febraban, Serasa e CVV. Foram consultadas em dezembro de 2026.
 
 O texto foi resumido e reescrito em linguagem simples. O glossário do Ministério da Justiça descreve os golpes, mas não diz como se proteger. Nesses casos, os sinais e passos foram escritos a partir da orientação geral do CERT.br: desconfiar da pressa, não pagar adiantado e confirmar por um canal oficial.
 

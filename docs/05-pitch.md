@@ -8,7 +8,7 @@
 
 "O Confere é um assistente virtual para esse momento. Você conta o que aconteceu ou cola a mensagem, e ele responde três coisas: se parece golpe, quais sinais encontrou e o que fazer agora.
 
-Ele usa uma base com 21 golpes e 10 orientações, feita a partir de fontes como Banco Central, Ministério da Justiça e CERT.br. E tem dois cuidados. Antes de enviar a mensagem para a IA, ele esconde dados como CPF e número de cartão. Depois, o código confere a resposta: se aparecer um telefone, prazo ou site que não está na base, ele retira."
+Ele usa uma base com 22 golpes e 10 orientações, feita a partir de fontes como Banco Central, Ministério da Justiça e CERT.br. E tem dois cuidados. Antes de enviar a mensagem para a IA, ele esconde dados como CPF e número de cartão. Depois, o código confere a resposta: se aparecer um telefone, prazo ou site que não está na base, ele retira."
 
 ## 3. Demonstração (1 minuto)
 

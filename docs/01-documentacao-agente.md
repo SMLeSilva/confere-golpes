@@ -27,7 +27,7 @@
 | Interface | Chat em Streamlit | `src/app.py` |
 | Privacidade | Oculta dados pessoais antes do envio | `src/privacidade.py` |
 | Base | Golpes, orientações e fontes em JSON | `src/base.py` e `data/` |
-| IA | Gemini, com um segundo modelo de reserva | `src/agente.py` |
+| IA | Gemini, com nova tentativa e um modelo de reserva | `src/agente.py` |
 | Conferência | Retira o que não está na base | `src/validacao.py` |
 
 ## Segurança contra respostas inventadas
@@ -37,6 +37,7 @@
 - O código retira frases com números ou sites que não estejam na base ou no relato.
 - Os passos nunca repetem telefone ou link do relato, porque ele pode ser do golpista.
 - Sem item válido da base, a resposta vira "não encontrei essa informação".
+- Quando não acha sinais, o texto é fixo e avisa que isso não é garantia.
 - O texto colado é tratado como material de análise, não como ordem.
 
 ## O que ele não faz
