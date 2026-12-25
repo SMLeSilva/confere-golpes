@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#0B6E4F"
+baseRadius = "medium"
+
+[browser]
+gatherUsageStats = false
